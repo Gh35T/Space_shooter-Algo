@@ -1,2 +1,2 @@
-# Space_shooter-Algo
-Just a PI project
+My first full made game.
+To start project download all .ogg and .jpg files.
